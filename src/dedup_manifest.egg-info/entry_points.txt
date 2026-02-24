@@ -1,0 +1,2 @@
+[console_scripts]
+dedup-manifest = dedup_manifest.cli:main

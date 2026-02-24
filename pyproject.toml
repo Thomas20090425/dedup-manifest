@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dedup-manifest"
+version = "0.1.0"
+description = "Generate safe duplicate-file cleanup manifests with dry-run-first workflow"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Thomas20090425"}]
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+dedup-manifest = "dedup_manifest.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]

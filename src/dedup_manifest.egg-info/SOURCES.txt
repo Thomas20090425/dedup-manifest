@@ -1,0 +1,14 @@
+LICENSE
+README.md
+pyproject.toml
+src/dedup_manifest/__init__.py
+src/dedup_manifest/cli.py
+src/dedup_manifest/core.py
+src/dedup_manifest/manifest.py
+src/dedup_manifest.egg-info/PKG-INFO
+src/dedup_manifest.egg-info/SOURCES.txt
+src/dedup_manifest.egg-info/dependency_links.txt
+src/dedup_manifest.egg-info/entry_points.txt
+src/dedup_manifest.egg-info/top_level.txt
+tests/test_core.py
+tests/test_manifest.py
